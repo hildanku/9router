@@ -403,7 +403,7 @@ export const PROVIDERS = {
   // Used by resolveXiaomiTokenplanBaseUrl below
   // === Free-tier providers (synced from OmniRoute) ===
   // Claude-format with Claude CLI header spoofing (auth: x-api-key)
-  agentrouter: { baseUrl: "https://agentrouter.org/v1/messages", format: "claude", headers: { ...CLAUDE_CLI_SPOOF_HEADERS } },
+  agentrouter: { baseUrl: "https://agentrouter.org/v1/chat/completions", format: "openai", headers: { "Originator": "codex_cli_rs", "User-Agent": "codex_cli_rs/0.101.0 (Mac OS 26.0.1; arm64) Apple_Terminal/464", "Version": "0.101.0" } },
   // OpenAI-compatible (auth: bearer)
   aimlapi: { baseUrl: "https://api.aimlapi.com/v1/chat/completions", format: "openai" },
   novita: { baseUrl: "https://api.novita.ai/v3/openai/chat/completions", format: "openai" },
